@@ -9,19 +9,21 @@ data:
   config.yaml: |
     apiVersion: kubescheduler.config.k8s.io/v1
     kind: KubeSchedulerConfiguration
+    clientConnection:
+      kubeconfig: /etc/kubernetes/scheduler.conf
     profiles:
       - schedulerName: gpu-scheduler
-        extenders:
-          - urlPrefix: http://sched-extender-sched-extender.default.svc:8888
-            filterVerb: filter
-            prioritizeVerb: prioritize
-            weight: 5
-            httpTimeout: 5s
-            nodeCacheCapable: false
-            ignorable: true
-            managedResources:
-              - name: nvidia.com/gpu
-                ignoredByScheduler: false
+    extenders:
+      - urlPrefix: http://sched-extender-sched-extender.default.svc:8888
+        filterVerb: filter
+        prioritizeVerb: prioritize
+        weight: 5
+        httpTimeout: 5s
+        nodeCacheCapable: false
+        ignorable: true
+        managedResources:
+          - name: nvidia.com/gpu
+            ignoredByScheduler: false
 
 ---
 # Source: sched-extender/templates/service.yaml
@@ -42,7 +44,7 @@ kind: Deployment
 metadata:
   name: sched-extender-sched-extender
 spec:
-  replicas: 1
+  replicas: 2
   selector:
     matchLabels: {app: sched-extender}
   template:

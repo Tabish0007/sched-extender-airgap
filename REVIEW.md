@@ -51,8 +51,7 @@ f2861cd). The fix commits are listed so a reviewer can `git show <sha>`.
 ## Flagged but not changed (would block a real 1.1)
 
 8. **`replicaCount: 1`.** Single replica in the scheduling hot path = SPOF.
-   Would ship `2` + anti-affinity + PDB. Not changed here to keep the proof
-   minimal; noted for 1.1 in RELEASE_PLAN.md.
+   Bumped to `2` in values.yaml (commit to follow). PDB is a follow-up in 1.1.
 
 9. **No resource requests/limits, no probes, no securityContext beyond
    runAsNonRoot/runAsUser.** The original chart has none of these. Flagged for

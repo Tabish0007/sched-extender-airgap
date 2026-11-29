@@ -1,21 +1,21 @@
 === Second scheduler configured with extender ===
 $ kubectl -n kube-system get pods -l app=gpu-scheduler
 NAME                            READY   STATUS    RESTARTS   AGE
-gpu-scheduler-cd44687c4-p4tmv   1/1     Running   0          6m49s
+gpu-scheduler-cd44687c4-p4tmv   1/1     Running   0          91m
 
 === GPU pod requesting extended resource, scheduled via gpu-scheduler ===
 $ kubectl get pod gpu-test -o wide
 NAME       READY   STATUS    RESTARTS   AGE   IP            NODE                   NOMINATED NODE   READINESS GATES
-gpu-test   1/1     Running   0          28s   10.244.0.11   airgap-control-plane   <none>           <none>
+gpu-test   1/1     Running   0          84m   10.244.0.11   airgap-control-plane   <none>           <none>
 
 === Schedule events (From: gpu-scheduler) ===
 $ kubectl describe pod gpu-test | grep -A 5 Events
 Events:
   Type    Reason     Age   From           Message
   ----    ------     ----  ----           -------
-  Normal  Scheduled  27s   gpu-scheduler  Successfully assigned default/gpu-test to airgap-control-plane
-  Normal  Pulled     27s   kubelet        spec.containers{c}: Container image "registry.site.internal:5000/sched-extender:1.0.0" already present on machine
-  Normal  Created    27s   kubelet        spec.containers{c}: Created container: c
+  Normal  Scheduled  84m   gpu-scheduler  Successfully assigned default/gpu-test to airgap-control-plane
+  Normal  Pulled     84m   kubelet        spec.containers{c}: Container image "registry.site.internal:5000/sched-extender:1.0.0" already present on machine
+  Normal  Created    84m   kubelet        spec.containers{c}: Created container: c
 
 === Extender log: scheduler called /filter for the pod ===
 $ kubectl logs -l app=sched-extender --tail=5

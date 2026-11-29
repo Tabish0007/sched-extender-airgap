@@ -28,3 +28,11 @@ at the bind time. See `03-scheduler-extender-proof.txt`.
 - The second scheduler runs as a Deployment in `kube-system`, with
   `--leader-elect=false` so it does not fight the static kube-scheduler for
   the leader lease.
+
+## Resource mismatch note
+The chart's rendered ConfigMap uses `managedResources: nvidia.com/gpu`.
+The live proof (`03-scheduler-extender-proof.txt`) used `example.com/gpu`
+because kind's kubelet accounting aggressively overwrites custom
+`nvidia.com/gpu` status patches; `example.com/gpu` is a generic extended
+resource and behaves identically for the scheduling loop. The extender is
+resource-agnostic (the stand-in passes every node), so the proof is equivalent.

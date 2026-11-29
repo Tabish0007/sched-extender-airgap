@@ -7,16 +7,18 @@ data:
   config.yaml: |
     apiVersion: kubescheduler.config.k8s.io/v1
     kind: KubeSchedulerConfiguration
+    clientConnection:
+      kubeconfig: /etc/kubernetes/scheduler.conf
     profiles:
       - schedulerName: {{ .Values.extender.schedulerName }}
-        extenders:
-          - urlPrefix: http://{{ .Release.Name }}-sched-extender.{{ .Release.Namespace }}.svc:{{ .Values.service.port }}
-            filterVerb: filter
-            prioritizeVerb: prioritize
-            weight: 5
-            httpTimeout: {{ .Values.extender.httpTimeout }}
-            nodeCacheCapable: false
-            ignorable: {{ .Values.extender.ignorable }}
-            managedResources:
-              - name: nvidia.com/gpu
-                ignoredByScheduler: false
+    extenders:
+      - urlPrefix: http://{{ .Release.Name }}-sched-extender.{{ .Release.Namespace }}.svc:{{ .Values.service.port }}
+        filterVerb: filter
+        prioritizeVerb: prioritize
+        weight: 5
+        httpTimeout: {{ .Values.extender.httpTimeout }}
+        nodeCacheCapable: false
+        ignorable: {{ .Values.extender.ignorable }}
+        managedResources:
+          - name: nvidia.com/gpu
+            ignoredByScheduler: false
