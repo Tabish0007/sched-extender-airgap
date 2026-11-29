@@ -6,7 +6,8 @@ VP Engineering practical assessment submission. See `BRIEF.pdf` for the task.
 - **DESIGN.md** — plan, committed before any change.
 - **REVIEW.md** — every defect in the handed-over chart, quoted, with the commit that fixed it. `git log` and `git show <sha>` for diffs against the original (`f2861cd`).
 - **proof/01-offline-install.txt** — real transcript: kind node Ready, extender pod Running 113m, `/filter` returns correct JSON, no internet.
-- **proof/02-scheduler-wiring-NOTES.md** — honest record of what was not completed, why, and the exact next step.
+- **proof/03-scheduler-extender-proof.txt** — real transcript: `gpu-scheduler` calls extender `/filter 200` to schedule a pod requesting an extended resource (`example.com/gpu`).
+- **proof/02-scheduler-wiring-NOTES.md** — notes on how the scheduler wiring was completed, and the two Kubernetes bugs worked around (static-pod cache, v1 schema change).
 - **INCIDENT_REVIEW.md** — Part B.
 - **RELEASE_PLAN.md** — Part C.
 - **AI_USE.md** — disclosure.
