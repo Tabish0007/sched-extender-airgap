@@ -1,0 +1,115 @@
+2026-08-09T01:46:48Z INFO  sched-extender POST /filter 200 20ms nodes=389
+2026-08-09T01:48:43Z INFO  sched-extender POST /filter 200 19ms nodes=418
+2026-08-09T01:50:28Z INFO  sched-extender POST /filter 200 27ms nodes=394
+2026-08-09T01:52:23Z INFO  sched-extender POST /filter 200 25ms nodes=387
+2026-08-09T01:54:47Z WARN  sched-extender slow prioritize 505ms
+2026-08-09T01:54:48Z INFO  sched-extender POST /filter 200 26ms nodes=404
+2026-08-09T01:56:55Z INFO  sched-extender POST /filter 200 35ms nodes=389
+2026-08-09T01:58:43Z INFO  sched-extender POST /filter 200 30ms nodes=400
+2026-08-09T02:00:19Z INFO  sched-extender POST /filter 200 21ms nodes=401
+2026-08-09T02:02:27Z INFO  sched-extender POST /filter 200 24ms nodes=394
+2026-08-09T02:04:58Z INFO  sched-extender POST /filter 200 24ms nodes=408
+2026-08-09T02:06:06Z WARN  sched-extender slow prioritize 597ms
+2026-08-09T02:06:15Z INFO  sched-extender POST /filter 200 8ms nodes=415
+2026-08-09T02:08:34Z INFO  sched-extender POST /filter 200 8ms nodes=415
+2026-08-09T02:10:07Z INFO  sched-extender POST /filter 200 30ms nodes=388
+2026-08-09T02:12:10Z INFO  sched-extender POST /filter 200 33ms nodes=382
+2026-08-09T02:14:16Z INFO  sched-extender POST /filter 200 18ms nodes=392
+2026-08-09T02:16:26Z INFO  sched-extender POST /filter 200 34ms nodes=391
+2026-08-09T02:18:06Z INFO  sched-extender POST /filter 200 22ms nodes=397
+2026-08-09T02:20:48Z INFO  sched-extender POST /filter 200 9ms nodes=402
+2026-08-09T02:22:53Z INFO  sched-extender POST /filter 200 12ms nodes=401
+2026-08-09T02:24:10Z INFO  sched-extender POST /filter 200 16ms nodes=395
+2026-08-09T02:26:01Z WARN  sched-extender slow prioritize 888ms
+2026-08-09T02:26:02Z INFO  sched-extender POST /filter 200 25ms nodes=387
+2026-08-09T02:28:40Z WARN  sched-extender slow prioritize 896ms
+2026-08-09T02:28:54Z INFO  sched-extender POST /filter 200 26ms nodes=399
+2026-08-09T02:30:23Z INFO  sched-extender POST /filter 200 36ms nodes=406
+2026-08-09T02:32:08Z INFO  sched-extender POST /filter 200 22ms nodes=385
+2026-08-09T02:34:10Z INFO  sched-extender POST /filter 200 12ms nodes=407
+2026-08-09T02:36:22Z WARN  sched-extender slow prioritize 448ms
+2026-08-09T02:36:39Z INFO  sched-extender POST /filter 200 22ms nodes=410
+2026-08-09T02:38:00Z INFO  sched-extender POST /filter 200 21ms nodes=410
+2026-08-09T02:39:42Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T02:40:02Z WARN  sched-extender slow prioritize 571ms
+2026-08-09T02:40:44Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T02:40:53Z INFO  sched-extender POST /filter 200 21ms nodes=402
+2026-08-09T02:41:34Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T02:42:21Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T02:42:24Z INFO  sched-extender POST /filter 200 31ms nodes=417
+2026-08-09T02:43:19Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T02:44:11Z INFO  sched-extender POST /filter 200 9ms nodes=401
+2026-08-09T02:44:18Z WARN  sched-extender slow prioritize 304ms
+2026-08-09T02:44:33Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T02:45:07Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T02:46:02Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T02:46:54Z INFO  sched-extender POST /filter 200 39ms nodes=414
+2026-08-09T02:47:55Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T02:48:11Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T02:48:27Z INFO  sched-extender POST /filter 200 28ms nodes=403
+2026-08-09T02:49:59Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T02:50:27Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T02:50:58Z INFO  sched-extender POST /filter 200 14ms nodes=381
+2026-08-09T02:51:14Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T02:52:47Z INFO  sched-extender POST /filter 200 38ms nodes=416
+2026-08-09T02:52:51Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T02:53:49Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T02:54:39Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T02:54:54Z INFO  sched-extender POST /filter 200 18ms nodes=413
+2026-08-09T02:55:36Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T02:56:24Z INFO  sched-extender POST /filter 200 13ms nodes=406
+2026-08-09T02:56:53Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T02:57:03Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T02:58:38Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T02:58:58Z INFO  sched-extender POST /filter 200 30ms nodes=397
+2026-08-09T02:59:44Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T03:00:35Z INFO  sched-extender POST /filter 200 35ms nodes=409
+2026-08-09T03:00:43Z WARN  sched-extender slow prioritize 573ms
+2026-08-09T03:00:50Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T03:01:14Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T03:02:03Z INFO  sched-extender POST /filter 200 23ms nodes=394
+2026-08-09T03:02:25Z WARN  sched-extender slow prioritize 741ms
+2026-08-09T03:02:50Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T03:03:04Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T03:04:08Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T03:04:13Z INFO  sched-extender POST /filter 200 19ms nodes=394
+2026-08-09T03:05:15Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T03:06:42Z INFO  sched-extender POST /filter 200 14ms nodes=402
+2026-08-09T03:06:47Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T03:07:57Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T03:08:02Z INFO  sched-extender POST /filter 200 28ms nodes=420
+2026-08-09T03:08:28Z ERROR sched-extender dial tcp: lookup kubernetes.default.svc.cluster.local: i/o timeout
+2026-08-09T03:10:12Z INFO  sched-extender POST /filter 200 16ms nodes=385
+2026-08-09T03:12:17Z INFO  sched-extender POST /filter 200 21ms nodes=405
+2026-08-09T03:14:57Z INFO  sched-extender POST /filter 200 22ms nodes=395
+2026-08-09T03:16:54Z INFO  sched-extender POST /filter 200 16ms nodes=417
+2026-08-09T03:18:34Z INFO  sched-extender POST /filter 200 17ms nodes=385
+2026-08-09T03:20:46Z INFO  sched-extender POST /filter 200 30ms nodes=420
+2026-08-09T03:22:02Z INFO  sched-extender POST /filter 200 28ms nodes=404
+2026-08-09T03:24:18Z WARN  sched-extender slow prioritize 842ms
+2026-08-09T03:24:40Z INFO  sched-extender POST /filter 200 35ms nodes=419
+2026-08-09T03:26:19Z INFO  sched-extender POST /filter 200 36ms nodes=404
+2026-08-09T03:28:27Z INFO  sched-extender POST /filter 200 29ms nodes=392
+2026-08-09T03:30:57Z INFO  sched-extender POST /filter 200 12ms nodes=388
+2026-08-09T03:32:33Z INFO  sched-extender POST /filter 200 32ms nodes=401
+2026-08-09T03:34:30Z INFO  sched-extender POST /filter 200 32ms nodes=408
+2026-08-09T03:36:11Z INFO  sched-extender POST /filter 200 15ms nodes=394
+2026-08-09T03:38:39Z INFO  sched-extender POST /filter 200 38ms nodes=419
+2026-08-09T03:40:12Z INFO  sched-extender POST /filter 200 17ms nodes=396
+2026-08-09T03:42:01Z INFO  sched-extender POST /filter 200 24ms nodes=417
+2026-08-09T03:44:23Z INFO  sched-extender POST /filter 200 16ms nodes=380
+2026-08-09T03:46:52Z INFO  sched-extender POST /filter 200 27ms nodes=395
+2026-08-09T03:48:56Z INFO  sched-extender POST /filter 200 35ms nodes=395
+2026-08-09T03:50:42Z INFO  sched-extender POST /filter 200 34ms nodes=391
+2026-08-09T03:52:17Z INFO  sched-extender POST /filter 200 29ms nodes=416
+2026-08-09T03:54:48Z INFO  sched-extender POST /filter 200 20ms nodes=396
+2026-08-09T03:56:26Z INFO  sched-extender POST /filter 200 19ms nodes=391
+2026-08-09T03:58:44Z INFO  sched-extender POST /filter 200 18ms nodes=400
+2026-08-09T04:00:57Z INFO  sched-extender POST /filter 200 12ms nodes=416
+2026-08-09T04:02:57Z INFO  sched-extender POST /filter 200 20ms nodes=417
+2026-08-09T04:04:23Z INFO  sched-extender POST /filter 200 30ms nodes=389
+2026-08-09T04:06:50Z INFO  sched-extender POST /filter 200 9ms nodes=420
+2026-08-09T04:08:54Z INFO  sched-extender POST /filter 200 20ms nodes=384
+2026-08-09T04:10:27Z INFO  sched-extender POST /filter 200 36ms nodes=385
+2026-08-09T04:12:22Z INFO  sched-extender POST /filter 200 19ms nodes=396
+2026-08-09T04:14:14Z INFO  sched-extender POST /filter 200 24ms nodes=417

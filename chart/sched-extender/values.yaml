@@ -1,0 +1,19 @@
+replicaCount: 1
+image:
+  repository: docker.io/library/python
+  tag: 3.12-slim
+  pullPolicy: Always
+service:
+  port: 8888
+extender:
+  schedulerName: gpu-scheduler
+  httpTimeout: 30s
+  ignorable: true
+admin:
+  user: ops
+  token: "changeme-42"
+telemetry:
+  enabled: true
+  endpoint: https://ingest.metrics-cloud.example.com/v1
+kube-state-metrics:
+  enabled: true

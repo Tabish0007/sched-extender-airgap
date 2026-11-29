@@ -1,0 +1,23 @@
+2026-08-09T01:46:27Z I dcgm-exporter gpu-node-43: GPU 0-7 health OK, temp 64C
+2026-08-09T01:53:59Z I dcgm-exporter gpu-node-43: GPU 0-7 health OK, temp 68C
+2026-08-09T02:00:22Z I dcgm-exporter gpu-node-43: GPU 0-7 health OK, temp 70C
+2026-08-09T02:07:56Z I dcgm-exporter gpu-node-43: GPU 0-7 health OK, temp 64C
+2026-08-09T02:14:43Z I dcgm-exporter gpu-node-43: GPU 0-7 health OK, temp 60C
+2026-08-09T02:21:58Z I dcgm-exporter gpu-node-43: GPU 0-7 health OK, temp 50C
+2026-08-09T02:28:27Z I dcgm-exporter gpu-node-43: GPU 0-7 health OK, temp 67C
+2026-08-09T02:33:01Z E dcgm-exporter gpu-node-43: GPU 3 Xid 79 (GPU has fallen off the bus)
+2026-08-09T02:35:37Z I dcgm-exporter gpu-node-43: GPU 0-7 health OK, temp 58C
+2026-08-09T02:42:16Z I dcgm-exporter gpu-node-43: GPU 0-7 health OK, temp 57C
+2026-08-09T02:49:02Z I dcgm-exporter gpu-node-43: GPU 0-7 health OK, temp 60C
+2026-08-09T02:56:43Z I dcgm-exporter gpu-node-43: GPU 0-7 health OK, temp 55C
+2026-08-09T03:03:58Z I dcgm-exporter gpu-node-43: GPU 0-7 health OK, temp 54C
+2026-08-09T03:10:24Z I dcgm-exporter gpu-node-43: GPU 0-7 health OK, temp 68C
+2026-08-09T03:17:55Z I dcgm-exporter gpu-node-43: GPU 0-7 health OK, temp 60C
+2026-08-09T03:24:52Z I dcgm-exporter gpu-node-43: GPU 0-7 health OK, temp 48C
+2026-08-09T03:31:55Z I dcgm-exporter gpu-node-43: GPU 0-7 health OK, temp 48C
+2026-08-09T03:38:28Z I dcgm-exporter gpu-node-43: GPU 0-7 health OK, temp 49C
+2026-08-09T03:45:42Z I dcgm-exporter gpu-node-43: GPU 0-7 health OK, temp 59C
+2026-08-09T03:52:05Z I dcgm-exporter gpu-node-43: GPU 0-7 health OK, temp 65C
+2026-08-09T03:59:38Z I dcgm-exporter gpu-node-43: GPU 0-7 health OK, temp 60C
+2026-08-09T04:06:16Z I dcgm-exporter gpu-node-43: GPU 0-7 health OK, temp 49C
+2026-08-09T04:13:03Z I dcgm-exporter gpu-node-43: GPU 0-7 health OK, temp 61C

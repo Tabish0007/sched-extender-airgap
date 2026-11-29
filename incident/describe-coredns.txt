@@ -1,0 +1,11 @@
+Name: coredns-6859
+Namespace: kube-system
+Containers:
+  coredns:
+    State: Waiting (CrashLoopBackOff)
+    Last State: Terminated
+      Reason: OOMKilled
+      Exit Code: 137
+    Restart Count: 5
+    Limits: memory: 170Mi
+    Requests: cpu: 100m, memory: 70Mi

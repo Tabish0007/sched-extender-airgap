@@ -1,0 +1,50 @@
+2026-08-09T01:46:34Z I image_gc_manager: disk usage within limits, no images removed
+2026-08-09T01:49:30Z I kubelet: Successfully probed container readiness
+2026-08-09T01:52:42Z W kubelet: failed to get stats for container: not found (transient)
+2026-08-09T01:55:18Z I kubelet: SyncLoop (PLEG): event for pod, ContainerStarted
+2026-08-09T01:58:30Z I kubelet: SyncLoop (PLEG): event for pod, ContainerStarted
+2026-08-09T02:01:01Z I image_gc_manager: disk usage within limits, no images removed
+2026-08-09T02:04:03Z W kubelet: failed to get stats for container: not found (transient)
+2026-08-09T02:07:18Z W kubelet: failed to get stats for container: not found (transient)
+2026-08-09T02:10:24Z I image_gc_manager: disk usage within limits, no images removed
+2026-08-09T02:13:51Z W kubelet: failed to get stats for container: not found (transient)
+2026-08-09T02:16:16Z W kubelet: failed to get stats for container: not found (transient)
+2026-08-09T02:19:41Z I kubelet: Volume mounted for pod (kubernetes.io/projected)
+2026-08-09T02:22:33Z I kubelet: Successfully probed container readiness
+2026-08-09T02:25:01Z W kubelet: failed to get stats for container: not found (transient)
+2026-08-09T02:28:44Z I kubelet: Successfully probed container readiness
+2026-08-09T02:31:00Z I image_gc_manager: disk usage within limits, no images removed
+2026-08-09T02:34:03Z I kubelet: SyncLoop (PLEG): event for pod, ContainerStarted
+2026-08-09T02:37:39Z I kubelet: Volume mounted for pod (kubernetes.io/projected)
+2026-08-09T02:40:45Z I kubelet: SyncLoop (PLEG): event for pod, ContainerStarted
+2026-08-09T02:43:06Z I kubelet: Successfully probed container readiness
+2026-08-09T02:46:28Z I kubelet: Volume mounted for pod (kubernetes.io/projected)
+2026-08-09T02:49:21Z I image_gc_manager: disk usage within limits, no images removed
+2026-08-09T02:52:00Z I kubelet: SyncLoop (PLEG): event for pod, ContainerStarted
+2026-08-09T02:55:20Z W kubelet: failed to get stats for container: not found (transient)
+2026-08-09T02:58:03Z I kubelet: Volume mounted for pod (kubernetes.io/projected)
+2026-08-09T03:01:20Z I kubelet: Volume mounted for pod (kubernetes.io/projected)
+2026-08-09T03:04:15Z I image_gc_manager: disk usage within limits, no images removed
+2026-08-09T03:07:53Z I kubelet: Volume mounted for pod (kubernetes.io/projected)
+2026-08-09T03:10:49Z W kubelet: failed to get stats for container: not found (transient)
+2026-08-09T03:13:53Z I image_gc_manager: disk usage within limits, no images removed
+2026-08-09T03:16:16Z W kubelet: failed to get stats for container: not found (transient)
+2026-08-09T03:19:17Z I kubelet: SyncLoop (PLEG): event for pod, ContainerStarted
+2026-08-09T03:22:05Z I kubelet: SyncLoop (PLEG): event for pod, ContainerStarted
+2026-08-09T03:25:13Z I kubelet: Volume mounted for pod (kubernetes.io/projected)
+2026-08-09T03:28:37Z I kubelet: SyncLoop (PLEG): event for pod, ContainerStarted
+2026-08-09T03:31:44Z I kubelet: Successfully probed container readiness
+2026-08-09T03:34:49Z I image_gc_manager: disk usage within limits, no images removed
+2026-08-09T03:37:29Z I kubelet: Volume mounted for pod (kubernetes.io/projected)
+2026-08-09T03:40:33Z I kubelet: SyncLoop (PLEG): event for pod, ContainerStarted
+2026-08-09T03:43:31Z I kubelet: SyncLoop (PLEG): event for pod, ContainerStarted
+2026-08-09T03:46:20Z I image_gc_manager: disk usage within limits, no images removed
+2026-08-09T03:49:02Z I kubelet: Successfully probed container readiness
+2026-08-09T03:52:55Z I kubelet: Successfully probed container readiness
+2026-08-09T03:55:59Z I kubelet: Volume mounted for pod (kubernetes.io/projected)
+2026-08-09T03:58:21Z I kubelet: SyncLoop (PLEG): event for pod, ContainerStarted
+2026-08-09T04:01:44Z I kubelet: Volume mounted for pod (kubernetes.io/projected)
+2026-08-09T04:04:29Z I kubelet: Successfully probed container readiness
+2026-08-09T04:07:22Z I kubelet: SyncLoop (PLEG): event for pod, ContainerStarted
+2026-08-09T04:10:56Z I image_gc_manager: disk usage within limits, no images removed
+2026-08-09T04:13:12Z I kubelet: SyncLoop (PLEG): event for pod, ContainerStarted

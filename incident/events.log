@@ -1,0 +1,30 @@
+2026-08-09T01:46:06Z Normal Scheduled pod/metrics-agent-297 Successfully assigned
+2026-08-09T01:53:31Z Normal Started pod/log-shipper-876 Started container
+2026-08-09T02:00:30Z Warning Unhealthy pod/log-shipper-824 Readiness probe failed: timeout (1 of 3)
+2026-08-09T02:07:24Z Normal Scheduled pod/metrics-agent-405 Successfully assigned
+2026-08-09T02:10:43Z Warning NodeNotReady node/worker-4 Node status is now: NodeNotReady
+2026-08-09T02:11:39Z Normal NodeReady node/worker-4 Node status is now: NodeReady
+2026-08-09T02:14:03Z Normal Pulled pod/sched-extender-42642 Container image already present
+2026-08-09T02:21:48Z Normal Started pod/log-shipper-560 Started container
+2026-08-09T02:28:15Z Normal Scheduled pod/metrics-agent-281 Successfully assigned
+2026-08-09T02:33:41Z Warning NodeCordoned node/gpu-node-43 cordoned by gpu-health-checker (Xid 79)
+2026-08-09T02:35:41Z Normal Started pod/log-shipper-841 Started container
+2026-08-09T02:38:10Z Warning BackOff pod/coredns-6859 Back-off restarting failed container
+2026-08-09T02:42:02Z Normal Pulled pod/sched-extender-18826 Container image already present
+2026-08-09T02:42:08Z Warning BackOff pod/coredns-6859 Back-off restarting failed container
+2026-08-09T02:46:33Z Warning BackOff pod/coredns-6859 Back-off restarting failed container
+2026-08-09T02:49:10Z Normal Scheduled pod/metrics-agent-828 Successfully assigned
+2026-08-09T02:50:29Z Warning BackOff pod/coredns-6859 Back-off restarting failed container
+2026-08-09T02:54:51Z Warning BackOff pod/coredns-6859 Back-off restarting failed container
+2026-08-09T02:56:16Z Normal Scheduled pod/metrics-agent-224 Successfully assigned
+2026-08-09T03:03:39Z Normal Pulled pod/sched-extender-61816 Container image already present
+2026-08-09T03:10:26Z Normal Pulled pod/sched-extender-97984 Container image already present
+2026-08-09T03:17:22Z Normal Started pod/log-shipper-724 Started container
+2026-08-09T03:24:51Z Normal Pulled pod/sched-extender-32543 Container image already present
+2026-08-09T03:31:15Z Normal Started pod/log-shipper-680 Started container
+2026-08-09T03:38:39Z Normal Scheduled pod/metrics-agent-153 Successfully assigned
+2026-08-09T03:45:53Z Normal Started pod/log-shipper-536 Started container
+2026-08-09T03:52:29Z Warning Unhealthy pod/log-shipper-708 Readiness probe failed: timeout (1 of 3)
+2026-08-09T03:59:51Z Normal Pulled pod/sched-extender-24089 Container image already present
+2026-08-09T04:06:28Z Normal Pulled pod/sched-extender-11934 Container image already present
+2026-08-09T04:13:22Z Normal Started pod/log-shipper-747 Started container

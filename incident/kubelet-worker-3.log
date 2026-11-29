@@ -1,0 +1,50 @@
+2026-08-09T01:46:23Z I kubelet: Volume mounted for pod (kubernetes.io/projected)
+2026-08-09T01:49:12Z I kubelet: Successfully probed container readiness
+2026-08-09T01:52:17Z I kubelet: Successfully probed container readiness
+2026-08-09T01:55:28Z W kubelet: failed to get stats for container: not found (transient)
+2026-08-09T01:58:50Z I kubelet: Successfully probed container readiness
+2026-08-09T02:01:46Z I kubelet: Successfully probed container readiness
+2026-08-09T02:04:57Z I image_gc_manager: disk usage within limits, no images removed
+2026-08-09T02:07:34Z I kubelet: Volume mounted for pod (kubernetes.io/projected)
+2026-08-09T02:10:31Z I kubelet: Successfully probed container readiness
+2026-08-09T02:13:12Z I kubelet: Volume mounted for pod (kubernetes.io/projected)
+2026-08-09T02:16:02Z I image_gc_manager: disk usage within limits, no images removed
+2026-08-09T02:19:29Z I kubelet: Successfully probed container readiness
+2026-08-09T02:22:06Z W kubelet: failed to get stats for container: not found (transient)
+2026-08-09T02:25:19Z I kubelet: Volume mounted for pod (kubernetes.io/projected)
+2026-08-09T02:28:23Z I kubelet: Successfully probed container readiness
+2026-08-09T02:31:00Z I kubelet: Successfully probed container readiness
+2026-08-09T02:34:16Z W kubelet: failed to get stats for container: not found (transient)
+2026-08-09T02:37:22Z I kubelet: Volume mounted for pod (kubernetes.io/projected)
+2026-08-09T02:40:13Z I image_gc_manager: disk usage within limits, no images removed
+2026-08-09T02:43:05Z W kubelet: failed to get stats for container: not found (transient)
+2026-08-09T02:46:54Z I kubelet: Successfully probed container readiness
+2026-08-09T02:49:07Z I kubelet: Volume mounted for pod (kubernetes.io/projected)
+2026-08-09T02:52:53Z I image_gc_manager: disk usage within limits, no images removed
+2026-08-09T02:55:32Z I kubelet: Volume mounted for pod (kubernetes.io/projected)
+2026-08-09T02:58:09Z W kubelet: failed to get stats for container: not found (transient)
+2026-08-09T03:01:26Z W kubelet: failed to get stats for container: not found (transient)
+2026-08-09T03:04:35Z I kubelet: Volume mounted for pod (kubernetes.io/projected)
+2026-08-09T03:07:33Z W kubelet: failed to get stats for container: not found (transient)
+2026-08-09T03:10:21Z I kubelet: Volume mounted for pod (kubernetes.io/projected)
+2026-08-09T03:13:28Z W kubelet: failed to get stats for container: not found (transient)
+2026-08-09T03:16:00Z I image_gc_manager: disk usage within limits, no images removed
+2026-08-09T03:19:47Z I kubelet: SyncLoop (PLEG): event for pod, ContainerStarted
+2026-08-09T03:22:58Z W kubelet: failed to get stats for container: not found (transient)
+2026-08-09T03:25:43Z W kubelet: failed to get stats for container: not found (transient)
+2026-08-09T03:28:33Z I kubelet: Successfully probed container readiness
+2026-08-09T03:31:22Z I image_gc_manager: disk usage within limits, no images removed
+2026-08-09T03:34:57Z I kubelet: Successfully probed container readiness
+2026-08-09T03:37:39Z I kubelet: SyncLoop (PLEG): event for pod, ContainerStarted
+2026-08-09T03:40:22Z W kubelet: failed to get stats for container: not found (transient)
+2026-08-09T03:43:23Z I image_gc_manager: disk usage within limits, no images removed
+2026-08-09T03:46:20Z I image_gc_manager: disk usage within limits, no images removed
+2026-08-09T03:49:18Z I image_gc_manager: disk usage within limits, no images removed
+2026-08-09T03:52:57Z I kubelet: Successfully probed container readiness
+2026-08-09T03:55:15Z I image_gc_manager: disk usage within limits, no images removed
+2026-08-09T03:58:05Z I kubelet: SyncLoop (PLEG): event for pod, ContainerStarted
+2026-08-09T04:01:50Z W kubelet: failed to get stats for container: not found (transient)
+2026-08-09T04:04:18Z I kubelet: Successfully probed container readiness
+2026-08-09T04:07:37Z I kubelet: Successfully probed container readiness
+2026-08-09T04:10:05Z W kubelet: failed to get stats for container: not found (transient)
+2026-08-09T04:13:12Z I kubelet: SyncLoop (PLEG): event for pod, ContainerStarted

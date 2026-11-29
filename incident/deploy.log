@@ -1,0 +1,2 @@
+2026-08-09T02:00:54Z helm upgrade sched-extender chart 0.3.0 -> 0.3.1 (config change: log level debug) status=deployed
+2026-08-09T02:33:06Z kubectl apply -f site-dns.yaml (ticket OPS-544, add site stub domains)
