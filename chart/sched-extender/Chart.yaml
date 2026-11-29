@@ -1,10 +1,9 @@
 apiVersion: v2
 name: sched-extender
 description: Scheduler extender that filters and scores nodes for GPU pods
-version: 0.3.0
+version: 0.3.1
 appVersion: "1.0"
-dependencies:
-  - name: kube-state-metrics
-    version: 5.x.x
-    repository: https://prometheus-community.github.io/helm-charts
-    condition: kube-state-metrics.enabled
+# kube-state-metrics dependency removed: it pulled from the public
+# prometheus-community repo (unreachable on an air-gapped site) and the
+# extender does not use it. If the site wants kube-state-metrics, it belongs
+# in a separate vendored chart.
