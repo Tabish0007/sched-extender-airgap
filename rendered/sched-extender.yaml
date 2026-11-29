@@ -1,0 +1,70 @@
+---
+# Source: sched-extender/templates/scheduler-config.yaml
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: sched-extender-scheduler-config
+  namespace: kube-system
+data:
+  config.yaml: |
+    apiVersion: kubescheduler.config.k8s.io/v1
+    kind: KubeSchedulerConfiguration
+    profiles:
+      - schedulerName: gpu-scheduler
+        extenders:
+          - urlPrefix: http://sched-extender-sched-extender.default.svc:8888
+            filterVerb: filter
+            prioritizeVerb: prioritize
+            weight: 5
+            httpTimeout: 5s
+            nodeCacheCapable: false
+            ignorable: true
+            managedResources:
+              - name: nvidia.com/gpu
+                ignoredByScheduler: false
+
+---
+# Source: sched-extender/templates/service.yaml
+apiVersion: v1
+kind: Service
+metadata:
+  name: sched-extender-sched-extender
+spec:
+  selector: {app: sched-extender}
+  ports:
+    - port: 8888
+      targetPort: 8888
+
+---
+# Source: sched-extender/templates/deployment.yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: sched-extender-sched-extender
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: sched-extender}
+  template:
+    metadata:
+      labels: {app: sched-extender}
+    spec:
+      containers:
+        - name: sched-extender
+          image: "registry.site.internal:5000/sched-extender:1.0.0"
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8888
+          env:
+            - name: ADMIN_USER
+              value: "ops"
+            - name: ADMIN_TOKEN
+              valueFrom:
+                secretKeyRef:
+                  name: sched-extender-sched-extender-admin
+                  key: token
+            - name: TELEMETRY_ENDPOINT
+              value: ""
+          securityContext:
+            runAsNonRoot: true
+            runAsUser: 10001
