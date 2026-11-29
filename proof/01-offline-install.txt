@@ -1,0 +1,11 @@
+=== cluster ===
+NAME                   STATUS   ROLES           AGE    VERSION
+airgap-control-plane   Ready    control-plane   118m   v1.32.0
+
+=== offline install (image loaded via kind, chart from local dir) ===
+NAME                                            READY   STATUS    RESTARTS   AGE    IP           NODE                   NOMINATED NODE   READINESS GATES
+sched-extender-sched-extender-f57767ddb-4snbq   1/1     Running   0          113m   10.244.0.5   airgap-control-plane   <none>           <none>
+
+=== extender serves /filter (port-forward, no internet) ===
+{"NodeNames": ["n1", "n2"], "FailedNodes": {}, "Error": ""}
+ok
