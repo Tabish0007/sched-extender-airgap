@@ -18,7 +18,7 @@ jobs:
           sudo mv ./kind /usr/local/bin/kind
 
       - name: Create cluster
-        run: kind create cluster --config kind-config.yaml
+        run: kind create cluster --name airgap --config kind-config.yaml
 
       - name: Build Docker image
         run: docker build -t registry.site.internal:5000/sched-extender:1.0.0 -f Dockerfile .
