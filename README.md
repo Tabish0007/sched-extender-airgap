@@ -1,4 +1,3 @@
-
 # Air-Gapped Scheduler Extender
 
 <img src="https://img.shields.io/badge/Kubernetes-v1.37-blue" alt="Kubernetes">
