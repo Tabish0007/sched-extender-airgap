@@ -61,3 +61,4 @@ helm install sched-extender chart/sched-extender
 1. Implement mTLS for the extender API to protect scheduler traffic beyond the cluster boundary.
 2. Package the extender as a Native Kubernetes Scheduler Framework Plugin instead of an external HTTP extender to improve performance and reduce network overhead.
 ```
+:)
